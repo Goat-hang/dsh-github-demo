@@ -1,5 +1,6 @@
+
 export const name = "github-demo";
 
-export function apple() {
+export function apply() {
   console.log("[github-demo] Hello from Github!");
 }
